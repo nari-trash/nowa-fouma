@@ -48,7 +48,7 @@ back.position.z = -.2; back.renderOrder = 1; orb.add(back);
 // twarz: zdjęcie przefarbowane shaderem na zielono, miękko wycięte w kółko, z liniami jak na hologramie
 const faceTex = new THREE.TextureLoader().load('face.png'); faceTex.colorSpace = THREE.SRGBColorSpace;
 const faceMat = new THREE.ShaderMaterial({
-  uniforms: { map: { value: faceTex }, time: { value: 0 }, crop: { value: new THREE.Vector4(.21, .39, .52, .49) } },
+  uniforms: { map: { value: faceTex }, time: { value: 0 }, crop: { value: new THREE.Vector4(.08, .17, .84, .79) } },
   vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
   fragmentShader: `uniform sampler2D map; uniform float time; uniform vec4 crop; varying vec2 vUv;
     void main(){

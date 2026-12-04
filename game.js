@@ -214,7 +214,7 @@ for (let x = -800; x <= 800; x += 400) for (let z = -800; z <= 800; z += 400) bo
 light(-500, 420, -500); light(500, 420, -500); light(-500, 420, 500); light(500, 420, 500); light(0, 300, -700, 0xff4040, 1.2, 700);
 
 // neon na ścianie
-const neon = new THREE.Mesh(new THREE.PlaneGeometry(900, 112), new THREE.MeshBasicMaterial({ map: signTex('NOWE STRUKTURY · POZIOM -2', '#45d2ff') }));
+const neon = new THREE.Mesh(new THREE.PlaneGeometry(900, 112), new THREE.MeshBasicMaterial({ map: signTex('NOWA FOUMA · POZIOM -2', '#45d2ff') }));
 neon.position.set(200, 340, 1199); neon.rotation.y = Math.PI; scene.add(neon);
 
 // bar z przekąskami na środku

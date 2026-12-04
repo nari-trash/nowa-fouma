@@ -4,3 +4,9 @@
 *.png binary
 *.jpg binary
 *.ico binary
+
+# Files from the upstream base repo keep its CRLF endings, so pulls from upstream merge cleanly
+*.html -text
+*.js -text
+*.css -text
+*.sql -text
