@@ -1,0 +1,10 @@
+{
+  "name": "Nowa Fouma",
+  "kind": "app",
+  "stack": ["HTML", "CSS", "JS", "Supabase"],
+  "owner": "nari-trash",
+  "status": "prototyping",
+  "description": "Static web hub with a 3D dashboard menu, wiki, forum, link library, YouTube TV and a small 3D lobby game.",
+  "tags": ["web", "fun", "wiki", "public"],
+  "notes": "Started from cipeczka2132323/nowestruktury (remote upstream); shares its Supabase project. Hosted on GitHub Pages, no custom domain."
+}
